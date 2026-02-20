@@ -1,0 +1,8 @@
+{
+    "project_name": "my-project",
+    "project_description": "A short description of the project",
+    "author_name": "Your Name",
+    "author_email": "you@example.com",
+    "github_username": "your-github",
+    "open_source_license": ["MIT", "Apache-2.0", "GPL-3.0", "Not open source"]
+}

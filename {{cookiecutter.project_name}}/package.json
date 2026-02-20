@@ -1,0 +1,35 @@
+{
+	"name": "{{cookiecutter.project_name}}",
+	"version": "0.1.0",
+	"description": "{{cookiecutter.project_description}}",
+	"type": "module",
+	"exports": {
+		".": {
+			"import": "./src/index.ts",
+			"types": "./src/index.ts"
+		}
+	},
+	"bin": {
+		"{{cookiecutter.project_name}}": "./src/cli.ts"
+	},
+	"scripts": {
+		"start": "bun run src/cli.ts",
+		"check": "bunx biome check .",
+		"lint": "bunx biome check --fix .",
+		"format": "bunx biome format --write .",
+		"typecheck": "bunx tsc --noEmit",
+		"test": "bun test",
+		"test:coverage": "bun test --coverage",
+		"quality": "bunx biome check --fix . && bunx tsc --noEmit && bun test"
+	},
+	"author": {
+		"name": "{{cookiecutter.author_name}}",
+		"email": "{{cookiecutter.author_email}}"
+	},
+	"license": "{{cookiecutter.open_source_license}}",
+	"devDependencies": {
+		"@biomejs/biome": "^1.9.0",
+		"@types/bun": "latest",
+		"typescript": "^5.7.0"
+	}
+}
